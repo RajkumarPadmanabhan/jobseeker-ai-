@@ -4,6 +4,8 @@ pip install requests beautifulsoup4
 Run it:
 python job_tracker.py
 
+**NEED API KEY For Searching 
+
 Enter a job keyword when prompted (e.g., python, developer, data).
 GUI opens showing a table of jobs:
 
